@@ -1,6 +1,7 @@
 ## 診断結果
 
 [こちら](Results)
+
 Welcome to the assessment wiki!
 # あなたのいいところ診断について
 
